@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact - Hidden Busan Tours</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">Hidden Busan</a>
+      <nav class="site-nav" id="siteNav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="packages.html">Packages</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu">&#9776;</button>
+    </div>
+  </header>
+
+  <main class="section container">
+    <h1 class="section-title">Contact &amp; Booking</h1>
+    <p class="section-sub">Have a question or ready to book? Send us a message below.</p>
+
+    <div class="two-col">
+      <div>
+        <h2>Agency Information</h2>
+        <p><strong>Address:</strong> 309 Suyeong-ro, Nam-gu, Busan, South Korea</p>
+        <p><strong>Phone:</strong> +82-51-000-0000</p>
+        <p><strong>Email:</strong> safeerhussainemail@gmail.com</p>
+        <p><strong>Business Hours:</strong> Monday – Saturday, 09:00 – 18:00</p>
+      </div>
+
+      <div>
+        <form id="contact-form">
+          <label for="name">Full Name:</label>
+          <input type="text" id="name" placeholder="Your name">
+
+          <label for="email">Email Address:</label>
+          <input type="text" id="email" placeholder="you@example.com">
+
+          <label for="package">Select Package:</label>
+          <select id="package">
+            <option value="">-- Choose a tour --</option>
+            <option value="1-day">1-Day Hidden Suyeong Tour (₩45,000)</option>
+            <option value="custom">Custom Private Tour</option>
+          </select>
+
+          <label for="message">Message:</label>
+          <textarea id="message" rows="4" placeholder="Preferred date, group size, or questions..."></textarea>
+
+          <button type="submit" class="btn">Send Inquiry</button>
+          <p id="result"></p>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><h3>Hidden Busan Tours</h3><p>Authentic, crowd-free local tours in Busan.</p></div>
+      <div><h3>Contact</h3><p>309 Suyeong-ro, Nam-gu, Busan<br>+82-51-000-0000<br>hello@hiddenbusan.kr</p></div>
+      <div><h3>Hours</h3><p>Mon–Sat: 09:00 – 18:00</p></div>
+    </div>
+    <p class="copyright">&copy; 2026 Hidden Busan Tours. All rights reserved.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>
