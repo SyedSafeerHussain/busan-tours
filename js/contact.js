@@ -2,7 +2,7 @@ const form = document.getElementById('contact-form');
 const result = document.getElementById('result');
 
 form.addEventListener('submit', function (event) {
-  event.preventDefault(); // Page reload hone se rokta hai
+  event.preventDefault(); // Keep the browser from reloading after form submission.
 
   const name = document.getElementById('name').value.trim();
   const email = document.getElementById('email').value.trim();

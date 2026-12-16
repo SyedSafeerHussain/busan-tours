@@ -1,4 +1,4 @@
-// 1. Filterable Gallery
+// Show only gallery images matching the selected destination filter.
 const filterButtons = document.querySelectorAll('.filter-btn');
 const galleryImages = document.querySelectorAll('#galleryGrid img');
 
@@ -18,7 +18,7 @@ filterButtons.forEach((button) => {
   });
 });
 
-// 2. Lightbox (Click image to zoom)
+// Open selected gallery images in a lightbox and close it on user dismissal.
 const galleryGrid = document.getElementById('galleryGrid');
 const lightbox = document.getElementById('lightbox');
 const lightboxImg = document.getElementById('lightboxImg');
@@ -39,7 +39,7 @@ document.addEventListener('keydown', (event) => {
   if (event.key === 'Escape') lightbox.classList.remove('active');
 });
 
-// 3. OpenStreetMap with Leaflet.js
+// Render the tour route map and add a marker with details for each destination.
 const map = L.map('map').setView([35.173, 129.118], 14);
 
 L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
