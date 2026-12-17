@@ -13,6 +13,21 @@ siteNav.classList.remove('open');
 navToggle.innerHTML = '&#9776;';
 }
 });
+// Switch the visible package details panel when a tab is selected.
+document.querySelectorAll('.tabs').forEach((tabs) => {
+const tabButtons = tabs.querySelectorAll('.tab-btn');
+const tabPanels = tabs.querySelectorAll('.tab-panel');
+
+tabButtons.forEach((button) => {
+button.addEventListener('click', () => {
+const selectedPanel = tabs.querySelector(`#${button.dataset.tab}`);
+if (!selectedPanel) return;
+
+tabButtons.forEach((tabButton) => tabButton.classList.toggle('active', tabButton === button));
+tabPanels.forEach((panel) => panel.classList.toggle('active', panel === selectedPanel));
+});
+});
+});
 // Mark the navigation link that matches the current page URL.
 const currentPage = location.pathname.split('/').pop() || 'index.html';
 siteNav.querySelectorAll('a').forEach((link) => {
